@@ -1,0 +1,19 @@
+# ML Studio V1 — Core dependencies
+# Pin major versions for reproducibility; patch versions may float.
+
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scikit-learn>=1.4,<2.0
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+streamlit>=1.33
+joblib>=1.4
+openpyxl>=3.1
+pytest>=8.0
+
+# Note: pandas 2.x is recommended for Streamlit Cloud / most student machines.
+# This sandbox currently has pandas 3.0 installed, which this project also
+# supports, but we pin the requirements.txt to the pandas 2.x line because
+# it is the most widely compatible version for a fresh `pip install -r
+# requirements.txt` on Windows/macOS student laptops as of this writing.
